@@ -66,56 +66,139 @@ include CMakeFiles/planta_interfaces__cpp.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/planta_interfaces__cpp.dir/progress.make
 
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__builder.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__struct.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__traits.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__type_support.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/sector_info.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__builder.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__struct.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__traits.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__type_support.hpp
 CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp
 CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__builder.hpp
 CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__struct.hpp
 CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__traits.hpp
 CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__type_support.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/gestion_carga.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__builder.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__struct.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__traits.hpp
+CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__type_support.hpp
 CMakeFiles/planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
 
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/lib/rosidl_generator_cpp/rosidl_generator_cpp
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_cpp/__init__.py
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/action__builder.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/action__struct.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/action__traits.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/action__type_support.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl__builder.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl__struct.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl__traits.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl__type_support.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/msg__builder.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/msg__struct.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/msg__traits.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/msg__type_support.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__builder.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__struct.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__traits.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__type_support.hpp.em
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: rosidl_adapter/planta_interfaces/srv/ObtenerSectores.idl
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
-rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/lib/rosidl_generator_cpp/rosidl_generator_cpp
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_cpp/__init__.py
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/action__builder.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/action__struct.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/action__traits.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/action__type_support.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl__builder.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl__struct.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl__traits.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/idl__type_support.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/msg__builder.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/msg__struct.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/msg__traits.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/msg__type_support.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__builder.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__struct.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__traits.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__type_support.hpp.em
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: rosidl_adapter/planta_interfaces/msg/MedicionElectrica.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: rosidl_adapter/planta_interfaces/msg/SectorInfo.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: rosidl_adapter/planta_interfaces/srv/ObtenerSectores.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: rosidl_adapter/planta_interfaces/action/GestionCarga.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/action_msgs/msg/GoalInfo.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/action_msgs/msg/GoalStatus.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/action_msgs/msg/GoalStatusArray.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/action_msgs/srv/CancelGoal.idl
+rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp: /opt/ros/jazzy/share/unique_identifier_msgs/msg/UUID.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/angelzambrano/proyecto/build/planta_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ code for ROS interfaces"
 	/usr/bin/python3 /opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp --generator-arguments-file /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_cpp__arguments.json
 
-rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__builder.hpp: rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp
+rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__builder.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__builder.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__struct.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__struct.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__traits.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__traits.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__type_support.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__type_support.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/sector_info.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/sector_info.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__builder.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__builder.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__struct.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__struct.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__traits.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__traits.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__type_support.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__type_support.hpp
+
+rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp
+
+rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__builder.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__builder.hpp
 
-rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__struct.hpp: rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp
+rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__struct.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__struct.hpp
 
-rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__traits.hpp: rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp
+rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__traits.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__traits.hpp
 
-rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__type_support.hpp: rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp
+rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__type_support.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__type_support.hpp
 
-rosidl_generator_cpp/planta_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp: rosidl_generator_cpp/planta_interfaces/srv/obtener_sectores.hpp
+rosidl_generator_cpp/planta_interfaces/action/gestion_carga.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/action/gestion_carga.hpp
+
+rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__builder.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__builder.hpp
+
+rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__struct.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__struct.hpp
+
+rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__traits.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__traits.hpp
+
+rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__type_support.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__type_support.hpp
+
+rosidl_generator_cpp/planta_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/planta_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
 
 planta_interfaces__cpp: CMakeFiles/planta_interfaces__cpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__builder.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__struct.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__traits.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/detail/gestion_carga__type_support.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/action/gestion_carga.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__builder.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__struct.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__traits.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/medicion_electrica__type_support.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__builder.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__struct.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__traits.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/detail/sector_info__type_support.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/medicion_electrica.hpp
 planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/msg/sector_info.hpp
 planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__builder.hpp
 planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__struct.hpp
 planta_interfaces__cpp: rosidl_generator_cpp/planta_interfaces/srv/detail/obtener_sectores__traits.hpp

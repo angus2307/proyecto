@@ -1,0 +1,86 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "planta_interfaces/msg/SectorInfo",
+      "fields": [
+        {
+          "name": "nombre_sector",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "estado",
+          "type": {
+            "type_id": 15,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "medicion",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "planta_interfaces/msg/MedicionElectrica"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "planta_interfaces/msg/MedicionElectrica",
+        "fields": [
+          {
+            "name": "voltaje",
+            "type": {
+              "type_id": 11,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "corriente",
+            "type": {
+              "type_id": 11,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "potencia",
+            "type": {
+              "type_id": 11,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "planta_interfaces/msg/SectorInfo",
+      "hash_string": "RIHS01_e550f99fb4f63b499bc11e9a3099277b7e70010ba45c0c5d0184ae5d43450b5b"
+    },
+    {
+      "type_name": "planta_interfaces/msg/MedicionElectrica",
+      "hash_string": "RIHS01_dfdf27d8a3a8d4316b538e0a1889d79f52be0ec2f506fc0b650ff29c0285ba01"
+    }
+  ]
+}

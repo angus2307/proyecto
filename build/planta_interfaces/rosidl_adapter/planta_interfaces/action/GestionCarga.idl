@@ -1,0 +1,36 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from planta_interfaces/action/GestionCarga.action
+// generated code does not contain a copyright notice
+
+
+module planta_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal")
+    struct GestionCarga_Goal {
+      string sector_origen;
+
+      double potencia_requerida;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct GestionCarga_Result {
+      boolean exito;
+
+      double potencia_generada_final;
+
+      string mensaje;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct GestionCarga_Feedback {
+      string evento;
+
+      string estado_transformadores;
+
+      double estabilidad_voltaje;
+
+      double potencia_actual;
+    };
+  };
+};

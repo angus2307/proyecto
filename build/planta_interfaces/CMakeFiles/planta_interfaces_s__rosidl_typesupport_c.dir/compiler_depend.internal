@@ -3,6 +3,15 @@
 
 CMakeFiles/planta_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/planta_interfaces/_planta_interfaces_s.ep.rosidl_typesupport_c.c.o
  /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_py/planta_interfaces/_planta_interfaces_s.ep.rosidl_typesupport_c.c
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/action/detail/gestion_carga__functions.h
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/action/detail/gestion_carga__struct.h
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/action/detail/gestion_carga__type_support.h
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/msg/detail/medicion_electrica__functions.h
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/msg/detail/medicion_electrica__struct.h
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/msg/detail/medicion_electrica__type_support.h
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/msg/detail/sector_info__functions.h
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/msg/detail/sector_info__struct.h
+ /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/msg/detail/sector_info__type_support.h
  /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/msg/rosidl_generator_c__visibility_control.h
  /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/srv/detail/obtener_sectores__functions.h
  /home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_c/planta_interfaces/srv/detail/obtener_sectores__struct.h
@@ -28,6 +37,7 @@ CMakeFiles/planta_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/pla
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h
  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h
  /opt/ros/jazzy/include/service_msgs/service_msgs/msg/detail/service_event_info__struct.h
+ /opt/ros/jazzy/include/unique_identifier_msgs/unique_identifier_msgs/msg/detail/uuid__struct.h
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
  /usr/include/asm-generic/errno-base.h

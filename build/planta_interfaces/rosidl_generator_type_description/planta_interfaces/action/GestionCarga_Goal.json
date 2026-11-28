@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "planta_interfaces/action/GestionCarga_Goal",
+      "fields": [
+        {
+          "name": "sector_origen",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "potencia_requerida",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "planta_interfaces/action/GestionCarga_Goal",
+      "hash_string": "RIHS01_d2ac7cb69df4b0f752568a4f21eec5b66a7a3626aa204934d4b975ef992ed890"
+    }
+  ]
+}

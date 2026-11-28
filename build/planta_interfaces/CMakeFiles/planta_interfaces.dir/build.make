@@ -66,8 +66,15 @@ include CMakeFiles/planta_interfaces.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/planta_interfaces.dir/progress.make
 
+CMakeFiles/planta_interfaces: /home/angelzambrano/proyecto/src/planta_interfaces/msg/MedicionElectrica.msg
+CMakeFiles/planta_interfaces: /home/angelzambrano/proyecto/src/planta_interfaces/msg/SectorInfo.msg
 CMakeFiles/planta_interfaces: /home/angelzambrano/proyecto/src/planta_interfaces/srv/ObtenerSectores.srv
+CMakeFiles/planta_interfaces: /home/angelzambrano/proyecto/src/planta_interfaces/action/GestionCarga.action
 CMakeFiles/planta_interfaces: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
+CMakeFiles/planta_interfaces: /opt/ros/jazzy/share/action_msgs/msg/GoalInfo.idl
+CMakeFiles/planta_interfaces: /opt/ros/jazzy/share/action_msgs/msg/GoalStatus.idl
+CMakeFiles/planta_interfaces: /opt/ros/jazzy/share/action_msgs/msg/GoalStatusArray.idl
+CMakeFiles/planta_interfaces: /opt/ros/jazzy/share/action_msgs/srv/CancelGoal.idl
 
 planta_interfaces: CMakeFiles/planta_interfaces
 planta_interfaces: CMakeFiles/planta_interfaces.dir/build.make

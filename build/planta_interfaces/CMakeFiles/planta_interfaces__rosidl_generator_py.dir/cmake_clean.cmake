@@ -1,4 +1,10 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/planta_interfaces__rosidl_generator_py.dir/rosidl_generator_py/planta_interfaces/action/_gestion_carga_s.c.o"
+  "CMakeFiles/planta_interfaces__rosidl_generator_py.dir/rosidl_generator_py/planta_interfaces/action/_gestion_carga_s.c.o.d"
+  "CMakeFiles/planta_interfaces__rosidl_generator_py.dir/rosidl_generator_py/planta_interfaces/msg/_medicion_electrica_s.c.o"
+  "CMakeFiles/planta_interfaces__rosidl_generator_py.dir/rosidl_generator_py/planta_interfaces/msg/_medicion_electrica_s.c.o.d"
+  "CMakeFiles/planta_interfaces__rosidl_generator_py.dir/rosidl_generator_py/planta_interfaces/msg/_sector_info_s.c.o"
+  "CMakeFiles/planta_interfaces__rosidl_generator_py.dir/rosidl_generator_py/planta_interfaces/msg/_sector_info_s.c.o.d"
   "CMakeFiles/planta_interfaces__rosidl_generator_py.dir/rosidl_generator_py/planta_interfaces/srv/_obtener_sectores_s.c.o"
   "CMakeFiles/planta_interfaces__rosidl_generator_py.dir/rosidl_generator_py/planta_interfaces/srv/_obtener_sectores_s.c.o.d"
   "libplanta_interfaces__rosidl_generator_py.pdb"

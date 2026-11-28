@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "planta_interfaces/srv/detail/obtener_sectores__functions.h"
-#include "rosidl_typesupport_interface/macros.h"
 #include "planta_interfaces/srv/detail/obtener_sectores__struct.h"
 #include "planta_interfaces/srv/detail/obtener_sectores__type_support.h"
+#include "planta_interfaces/srv/detail/obtener_sectores__functions.h"
+#include "rosidl_typesupport_interface/macros.h"
 
 #ifdef __cplusplus
 extern "C"

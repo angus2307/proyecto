@@ -1,2 +1,8 @@
+action/GestionCarga.action
+action/GestionCarga.idl
+msg/MedicionElectrica.idl
+msg/MedicionElectrica.msg
+msg/SectorInfo.idl
+msg/SectorInfo.msg
 srv/ObtenerSectores.idl
 srv/ObtenerSectores.srv

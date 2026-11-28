@@ -47,7 +47,19 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/msg" TYPE FILE FILES "/home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_type_description/planta_interfaces/msg/MedicionElectrica.json")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/msg" TYPE FILE FILES "/home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_type_description/planta_interfaces/msg/SectorInfo.json")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/srv" TYPE FILE FILES "/home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_type_description/planta_interfaces/srv/ObtenerSectores.json")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/action" TYPE FILE FILES "/home/angelzambrano/proyecto/build/planta_interfaces/rosidl_generator_type_description/planta_interfaces/action/GestionCarga.json")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -367,11 +379,35 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/msg" TYPE FILE FILES "/home/angelzambrano/proyecto/build/planta_interfaces/rosidl_adapter/planta_interfaces/msg/MedicionElectrica.idl")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/msg" TYPE FILE FILES "/home/angelzambrano/proyecto/build/planta_interfaces/rosidl_adapter/planta_interfaces/msg/SectorInfo.idl")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/srv" TYPE FILE FILES "/home/angelzambrano/proyecto/build/planta_interfaces/rosidl_adapter/planta_interfaces/srv/ObtenerSectores.idl")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/action" TYPE FILE FILES "/home/angelzambrano/proyecto/build/planta_interfaces/rosidl_adapter/planta_interfaces/action/GestionCarga.idl")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/msg" TYPE FILE FILES "/home/angelzambrano/proyecto/src/planta_interfaces/msg/MedicionElectrica.msg")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/msg" TYPE FILE FILES "/home/angelzambrano/proyecto/src/planta_interfaces/msg/SectorInfo.msg")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/srv" TYPE FILE FILES "/home/angelzambrano/proyecto/src/planta_interfaces/srv/ObtenerSectores.srv")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/planta_interfaces/action" TYPE FILE FILES "/home/angelzambrano/proyecto/src/planta_interfaces/action/GestionCarga.action")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)

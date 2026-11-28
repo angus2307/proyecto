@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from planta_interfaces/msg/SectorInfo.msg
+// generated code does not contain a copyright notice
+
+#include "planta_interfaces/msg/MedicionElectrica.idl"
+
+module planta_interfaces {
+  module msg {
+    struct SectorInfo {
+      string nombre_sector;
+
+      boolean estado;
+
+      planta_interfaces::msg::MedicionElectrica medicion;
+    };
+  };
+};

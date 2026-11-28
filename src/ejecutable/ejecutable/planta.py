@@ -75,9 +75,6 @@ class Planta(Node):
         )
         return float(round(total, 2))
 
-    def obtener_ms_actuales(self):
-        return self.get_clock().now().nanoseconds // 1_000_000
-
     def listener_callback(self, msg: SectorInfo):
         nombre = msg.nombre_sector
         ahora_ms = self.obtener_ms_actuales()
@@ -109,6 +106,18 @@ class Planta(Node):
         pot_gen = self.calcular_potencia_generada()
         pot_req = self.calcular_potencia_requerida()
 
+        # Reactivación automática si estaba apagado y su consumo entra en la capacidad máxima
+        if not msg.estado and not self.accion_en_curso:
+            pot_max = float(self.get_parameter('potencia_base').value) + self.cap_g + self.cap_m + self.cap_p
+            if (pot_req + float(msg.medicion.potencia)) <= pot_max:
+                msg.estado = True
+                self.datos_sectores[nombre].estado = True
+                cmd = SectorInfo()
+                cmd.nombre_sector = nombre
+                cmd.estado = True
+                self.pub_comando.publish(cmd)
+                pot_req = self.calcular_potencia_requerida()
+
         en_necesidad = pot_gen < pot_req
         hay_transformador_activo = self.tg or self.tm or self.tp
         en_surplus = ((pot_gen - pot_req) > 20.0) and hay_transformador_activo
@@ -118,6 +127,11 @@ class Planta(Node):
                 f'[{nombre}] Cambio detectado ({delta_ms} ms). Gen: {pot_gen} | Req: {pot_req}. Disparando Acción...'
             )
             self.disparar_accion(nombre, pot_req)
+
+    def obtener_ms_actuales(self):
+        return self.get_clock().now().nanoseconds // 1_000_000
+
+    
 
     def disparar_accion(self, sector_origen: str, pot_req: float):
         if not self.action_client.wait_for_server(timeout_sec=1.0):
