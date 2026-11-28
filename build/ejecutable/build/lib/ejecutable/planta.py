@@ -231,13 +231,13 @@ class Planta(Node):
             result.mensaje = f"Fallo: demanda ({potenciaR}) supera capacidad máxima ({potenciaGe}). {sector_obj} deslastrado."
             self.get_logger().error(f'[ACTION RESULT] FALLIDO -> {sector_obj} pasa a estado False.')
 
-            # Desactivar el sector localmente primero para recalcular la demanda real sin él
+           
             if sector_obj in self.datos_sectores:
                 self.datos_sectores[sector_obj].estado = False
 
             potenciaR_sin_sector = self.calcular_potencia_requerida()
 
-            # Apagar los transformadores que sobren ahora que el sector fue desactivado
+            
             while (potenciaGe - potenciaR_sin_sector) > 20.0:
                 excedente = potenciaGe - potenciaR_sin_sector
                 opciones = []
@@ -271,7 +271,7 @@ class Planta(Node):
                 self.get_logger().info(f'[ACTION FEEDBACK] {evento} -> Gen: {potenciaGe}')
                 time.sleep(1.0)
 
-        # Actualizar estado local y notificar al nodo del sector
+        
         if sector_obj in self.datos_sectores:
             self.datos_sectores[sector_obj].estado = cmd.estado
         self.pub_comando.publish(cmd)
@@ -289,29 +289,50 @@ class Planta(Node):
             return response
 
         response.exito = True
-        response.lineas = ["=== ESTADO DE LOS SECTORES ==="]
+        response.lineas = [
+            "==================================================",
+            "              ESTADO DE LOS SECTORES              ",
+            "==================================================",
+            ""
+        ]
 
         for nombre in sorted(self.datos_sectores.keys()):
             s = self.datos_sectores[nombre]
-            estado_txt = "ACTIVO" if s.estado else "FALLIDO/INACTIVO"
+            estado_txt = "ACTIVO  " if s.estado else "INACTIVO"
             linea = (
-                f"{nombre} -> Estado: {estado_txt} | "
-                f"V: {s.medicion.voltaje} V | I: {s.medicion.corriente} A | P: {s.medicion.potencia} W"
+                f"  • {nombre:<8} | Estado: {estado_txt} | "
+                f"V: {s.medicion.voltaje:>5.1f} V | "
+                f"I: {s.medicion.corriente:>4.1f} A | "
+                f"P: {s.medicion.potencia:>6.1f} W"
+                f""
             )
             response.lineas.append(linea)
+            response.lineas.append("")  # <-- Línea en blanco después de cada sector
 
-        response.lineas.append("=== ESTADO DE TRANSFORMADORES Y GENERACION ===")
-        response.lineas.append(f"Transformador G (50): {'ACTIVADO' if self.tg else 'DESACTIVADO'}")
-        response.lineas.append(f"Transformador M (30): {'ACTIVADO' if self.tm else 'DESACTIVADO'}")
-        response.lineas.append(f"Transformador P (20): {'ACTIVADO' if self.tp else 'DESACTIVADO'}")
-        response.lineas.append(
-            f"Potencia Generada: {self.calcular_potencia_generada()} | Potencia Requerida Activa: {self.calcular_potencia_requerida()}"
-        )
-
-        for l in response.lineas:
-            self.get_logger().info(l)
+        response.lineas.extend([
+            "==================================================",
+            "       TRANSFORMADORES Y BALANCE ENERGETICO       ",
+            "==================================================",
+            "",
+            f"  • Transformador G (50 W) : {'ACTIVADO' if self.tg else 'DESACTIVADO'}",
+            "",
+            f"  • Transformador M (30 W) : {'ACTIVADO' if self.tm else 'DESACTIVADO'}",
+            " ",
+            f"  • Transformador P (20 W) : {'ACTIVADO' if self.tp else 'DESACTIVADO'}",
+            "",
+            "--------------------------------------------------",
+            "                                                                     ",
+            f"  • Potencia Base          : {float(self.get_parameter('potencia_base').value):.1f} W",
+            "",
+            f"  • Potencia Generada      : {self.calcular_potencia_generada():.1f} W",
+            " ",
+            f"  • Potencia Requerida     : {self.calcular_potencia_requerida():.1f} W",
+            " ",
+            "=================================================="
+        ])
 
         return response
+
 
 def main(args=None):
     rclpy.init(args=args)

@@ -9,8 +9,8 @@ class SectorC(Node):
         super().__init__('sectorC')
         self.nombre = "Sector C"
 
-        self.declare_parameter('voltaje', 48.0)
-        self.declare_parameter('corriente', 3.0)
+        self.declare_parameter('voltaje', 30.0)
+        self.declare_parameter('corriente', 1.0)
         self.declare_parameter('estado', True)
 
         self.voltaje = float(self.get_parameter('voltaje').value)
