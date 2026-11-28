@@ -231,6 +231,46 @@ class Planta(Node):
             result.mensaje = f"Fallo: demanda ({potenciaR}) supera capacidad máxima ({potenciaGe}). {sector_obj} deslastrado."
             self.get_logger().error(f'[ACTION RESULT] FALLIDO -> {sector_obj} pasa a estado False.')
 
+            # Desactivar el sector localmente primero para recalcular la demanda real sin él
+            if sector_obj in self.datos_sectores:
+                self.datos_sectores[sector_obj].estado = False
+
+            potenciaR_sin_sector = self.calcular_potencia_requerida()
+
+            # Apagar los transformadores que sobren ahora que el sector fue desactivado
+            while (potenciaGe - potenciaR_sin_sector) > 20.0:
+                excedente = potenciaGe - potenciaR_sin_sector
+                opciones = []
+                if self.tg and self.cap_g <= excedente:
+                    opciones.append(("G", excedente - self.cap_g))
+                if self.tm and self.cap_m <= excedente:
+                    opciones.append(("M", excedente - self.cap_m))
+                if self.tp and self.cap_p <= excedente:
+                    opciones.append(("P", excedente - self.cap_p))
+
+                if not opciones:
+                    break
+
+                mejor = min(opciones, key=lambda x: x[1])[0]
+                if mejor == "G":
+                    self.tg = False
+                    evento = "Desactivado transformador G (50) tras deslastre"
+                elif mejor == "M":
+                    self.tm = False
+                    evento = "Desactivado transformador M (30) tras deslastre"
+                else:
+                    self.tp = False
+                    evento = "Desactivado transformador P (20) tras deslastre"
+
+                potenciaGe = self.calcular_potencia_generada()
+                feedback_msg.evento = evento
+                feedback_msg.estado_transformadores = f"G:{self.tg} | M:{self.tm} | P:{self.tp}"
+                feedback_msg.estabilidad_voltaje = 100.0
+                feedback_msg.potencia_actual = potenciaGe
+                goal_handle.publish_feedback(feedback_msg)
+                self.get_logger().info(f'[ACTION FEEDBACK] {evento} -> Gen: {potenciaGe}')
+                time.sleep(1.0)
+
         # Actualizar estado local y notificar al nodo del sector
         if sector_obj in self.datos_sectores:
             self.datos_sectores[sector_obj].estado = cmd.estado
@@ -240,6 +280,7 @@ class Planta(Node):
         self.accion_en_curso = False
         goal_handle.succeed()
         return result
+
 
     def servicio_callback(self, request, response):
         if not self.datos_sectores:

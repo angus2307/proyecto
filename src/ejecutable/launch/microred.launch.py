@@ -29,6 +29,6 @@ def generate_launch_description():
             executable='sectorC',
             name='sectorC',
             output='screen',
-            parameters=[{'voltaje': 48.0, 'corriente': 3.0, 'estado': False}]
+            parameters=[{'voltaje': 30.0, 'corriente': 3.0, 'estado': True}]
         ),
     ])

@@ -11,7 +11,7 @@ class SectorC(Node):
 
         self.declare_parameter('voltaje', 48.0)
         self.declare_parameter('corriente', 3.0)
-        self.declare_parameter('estado', False)
+        self.declare_parameter('estado', True)
 
         self.voltaje = float(self.get_parameter('voltaje').value)
         self.corriente = float(self.get_parameter('corriente').value)
