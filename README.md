@@ -68,11 +68,12 @@ Ejecuta el archivo `launch` para iniciar simultáneamente `planta`, `sectorA`, `
 ```bash
 ros2 launch ejecutable microred.launch.py
 ```
+
 * **Condiciones iniciales por defecto:**
   * Generación base de la planta: `100.0 W` (transformadores `G=50 W`, `M=30 W`, `P=20 W` apagados; capacidad máxima total: `200.0 W`).
   * `Sector A`: `12.0 V`, `2.5 A` (`30.0 W`) — `estado: True`.
   * `Sector B`: `24.0 V`, `1.5 A` (`36.0 W`) — `estado: True`.
-  * `Sector C`: `48.0 V`, `3.0 A` (`144.0 W`) — `estado: False` (inactivo inicialmente).
+  * `Sector C`: `30 V`, `1.0 A` (`30.0 W`) — `estado: True`
 
 ---
 
@@ -84,6 +85,7 @@ cd ~/Desktop/SSR/proyecto
 source /opt/ros/jazzy/setup.bash
 source install/setup.bash
 ```
+
 
 #### A. Visualizar la arquitectura de nodos y tópicos (`rqt_graph`)
 ```bash
@@ -100,20 +102,20 @@ Devuelve el voltaje, corriente, potencia y estado de cada sector, además del es
 #### C. Prueba 1: Aumento de demanda cubierto por transformadores (Restablecimiento exitoso)
 Incrementa la corriente del `Sector A` para superar los `100.0 W` base sin exceder la capacidad máxima de `200.0 W`:
 ```bash
-ros2 param set /sectorA corriente 6.0
+ros2 param set /sectorA corriente 3.0
 ```
-* **Comportamiento esperado:** La demanda total sube a `108.0 W`. La planta detecta el déficit, dispara la acción `/gestionar_carga`, enciende el transformador `P (20 W)` alcanzando `120.0 W` y envía la confirmación `ACEPTADO (Activo)` al `Sector A`.
+* **Comportamiento esperado:** La demanda total sube a `120.0 W`. La planta detecta el déficit, dispara la acción `/gestionar_carga`, enciende el transformador `G (50 W)` alcanzando `150 W` y envía la confirmación `ACEPTADO (Activo)` al `Sector A`.
 
 #### D. Prueba 2: Sobrecarga y Deslastre de Carga (Fallo controlado)
-Activa el `Sector C` (`144.0 W`) mediante parámetros dinámicos para provocar un déficit superior a la capacidad instalada:
+Se modifica el sector `Sector C` (`90.0 W`) mediante parámetros dinámicos para provocar un déficit superior a la capacidad instalada:
 ```bash
-ros2 param set /sectorC estado true
+ros2 param set /sectorC corriente 4.0
 ```
-* **Comportamiento esperado:** La demanda total supera los `200.0 W` máximos de la planta. La acción `/gestionar_carga` conecta escalonadamente los transformadores `G (50 W)`, `M (30 W)` y `P (20 W)` reportando *feedback* en cada paso; al verificar que la generación máxima (`200.0 W`) no cubre la demanda, emite el resultado `FALLIDO` y envía la orden de deslastre (`estado = False`) al `Sector C`.
+* **Comportamiento esperado:** La demanda total supera los `200.0 W` máximos de la planta. La acción `/gestionar_carga` conecta escalonadamente los transformadores `G (50 W)`, `M (30 W)` y `P (20 W)` reportando *feedback* en cada paso; al verificar que la generación máxima (`200.0 W`) no cubre la demanda, emite el resultado `FALLIDO` y envía la orden de deslastre (`estado = False`) al `Sector C`para luego desactivar los generadores que no son necesarios con ese sector desconectado.
 
-#### E. Prueba 3: Desconexión automática por excedente de energía (> 20 W)
-Reduce nuevamente la demanda del `Sector A` para generar un excedente superior a `20.0 W`:
+#### E. Prueba 3: Reconexion automática por excedente de energía 
+Reduce la demanda del `Sector C` para generar un excedente superior a `20.0 W`:
 ```bash
-ros2 param set /sectorA corriente 1.0
+ros2 param set /sectorC corriente 1.0
 ```
 * **Comportamiento esperado:** La planta detecta un excedente mayor a `20.0 W` y apaga automáticamente los transformadores innecesarios sin dejar caer la generación por debajo de la demanda activa.
