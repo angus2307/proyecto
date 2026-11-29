@@ -1,9 +1,0 @@
-{
-  "package_name": "planta_interfaces",
-  "non_idl_tuples": [
-    "/home/angelzambrano/proyecto/src/planta_interfaces:msg/MedicionElectrica.msg",
-    "/home/angelzambrano/proyecto/src/planta_interfaces:msg/SectorInfo.msg",
-    "/home/angelzambrano/proyecto/src/planta_interfaces:srv/ObtenerSectores.srv",
-    "/home/angelzambrano/proyecto/src/planta_interfaces:action/GestionCarga.action"
-  ]
-}
