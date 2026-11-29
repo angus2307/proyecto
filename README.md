@@ -53,6 +53,7 @@ El espacio de trabajo se encuentra dentro de la carpeta `proyecto/` y contiene d
 
 4. **Compilar los paquetes (`planta_interfaces` y `ejecutable`):**
    ```bash
+   cd (poner ruta de donde se guardo el paquete en el workspace)/proyecto  
    colcon build --packages-select planta_interfaces ejecutable
    source install/setup.bash
    ```
