@@ -115,11 +115,11 @@ ros2 param set /sectorC corriente 5.0
 * **Comportamiento esperado:** La demanda total supera los `200.0 W` máximos de la planta. La acción `/gestionar_carga` conecta escalonadamente los transformadores `G (50 W)`, `M (30 W)` y `P (20 W)` reportando *feedback* en cada paso; al verificar que la generación máxima (`200.0 W`) no cubre la demanda, emite el resultado `FALLIDO` y envía la orden de deslastre (`estado = False`) al `Sector C`para luego desactivar los generadores que no son necesarios con ese sector desconectado.
 
 #### E. Prueba 3: Activacion de todos los transformadores 
-Reduce la demanda del `Sector C` para gentrar al rango de activacion de los transformadores `:
+Reduce la demanda del `Sector C` para entrar al rango de activacion de los transformadores:
 ```bash
 ros2 param set /sectorC corriente 4.0
 ```
-* **Comportamiento esperado:** La planta detecta la reduccion de consumo del sector C y va activando transformadores para satisfcer la nueva demanda llegando a activar todos cumpliendo con la nueva demanda de 192 w con 200 w dados por todos los transofmadores 
+* **Comportamiento esperado:** La planta detecta la reduccion de consumo del sector C y va activando transformadores para satisfacer la nueva demanda llegando a activar todos cumpliendo con la nueva demanda de 192 w con 200 w dados por todos los transofmadores 
 
 
 
@@ -128,4 +128,4 @@ Reduce la demanda del `Sector C` para generar un excedente superior a `20.0 W`:
 ```bash
 ros2 param set /sectorC corriente 3.0
 ```
-* **Comportamiento esperado:** La planta detecta un excedente mayor a `20.0 W (ya que ese es el minimo excedente que debe haber para desconectar un transofmrador ` y apaga automáticamente los transformadores innecesarios sin dejar caer la generación por debajo de la demanda activa. Bajando a 162 w teniendo un excedente de 30 w y desconectadno el tranformador M 
+* **Comportamiento esperado:** La planta detecta un excedente mayor a `20.0 W (ya que ese es el minimo excedente que debe haber para desconectar un transformador ` y apaga automáticamente los transformadores innecesarios sin dejar caer la generación por debajo de la demanda activa. Bajando a 162 w teniendo un excedente de 30 w y desconectadno el tranformador M 
