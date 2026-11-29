@@ -94,6 +94,7 @@ rqt_graph
 *(Muestra la comunicación en tiempo real entre `/sectorA`, `/sectorB`, `/sectorC` y `/planta` a través de `/info_sectores`, `/comando_sector` y la acción `/gestionar_carga`).*
 
 #### B. Consultar el estado de sectores y transformadores (Servicio)
+Con este servicio se sugiere se revise las modificaciones en el resto de pruebas (insertar codigo de servicio tra cada prueba)
 ```bash
 ros2 service call /mostrar_sectores planta_interfaces/srv/ObtenerSectores
 ```
@@ -104,18 +105,27 @@ Incrementa la corriente del `Sector A` para superar los `100.0 W` base sin exced
 ```bash
 ros2 param set /sectorA corriente 3.0
 ```
-* **Comportamiento esperado:** La demanda total sube a `120.0 W`. La planta detecta el déficit, dispara la acción `/gestionar_carga`, enciende el transformador `G (50 W)` alcanzando `150 W` y envía la confirmación `ACEPTADO (Activo)` al `Sector A`.
+* **Comportamiento esperado:** La demanda total sube a `102.0 W`. La planta detecta el déficit, dispara la acción `/gestionar_carga`, enciende el transformador `P (20 W)` alcanzando `120 W` y envía la confirmación `ACEPTADO (Activo)` al `Sector A`.
 
 #### D. Prueba 2: Sobrecarga y Deslastre de Carga (Fallo controlado)
 Se modifica el sector `Sector C` (`90.0 W`) mediante parámetros dinámicos para provocar un déficit superior a la capacidad instalada:
 ```bash
-ros2 param set /sectorC corriente 4.0
+ros2 param set /sectorC corriente 5.0
 ```
 * **Comportamiento esperado:** La demanda total supera los `200.0 W` máximos de la planta. La acción `/gestionar_carga` conecta escalonadamente los transformadores `G (50 W)`, `M (30 W)` y `P (20 W)` reportando *feedback* en cada paso; al verificar que la generación máxima (`200.0 W`) no cubre la demanda, emite el resultado `FALLIDO` y envía la orden de deslastre (`estado = False`) al `Sector C`para luego desactivar los generadores que no son necesarios con ese sector desconectado.
 
-#### E. Prueba 3: Reconexion automática por excedente de energía 
+#### E. Prueba 3: Activacion de todos los transformadores 
+Reduce la demanda del `Sector C` para gentrar al rango de activacion de los transformadores `:
+```bash
+ros2 param set /sectorC corriente 4.0
+```
+* **Comportamiento esperado:** La planta detecta la reduccion de consumo del sector C y va activando transformadores para satisfcer la nueva demanda llegando a activar todos cumpliendo con la nueva demanda de 192 w con 200 w dados por todos los transofmadores 
+
+
+
+#### F. Prueba 4: desconexion automática por excedente de energía 
 Reduce la demanda del `Sector C` para generar un excedente superior a `20.0 W`:
 ```bash
-ros2 param set /sectorC corriente 1.0
+ros2 param set /sectorC corriente 3.0
 ```
-* **Comportamiento esperado:** La planta detecta un excedente mayor a `20.0 W` y apaga automáticamente los transformadores innecesarios sin dejar caer la generación por debajo de la demanda activa.
+* **Comportamiento esperado:** La planta detecta un excedente mayor a `20.0 W (ya que ese es el minimo excedente que debe haber para desconectar un transofmrador ` y apaga automáticamente los transformadores innecesarios sin dejar caer la generación por debajo de la demanda activa. Bajando a 162 w teniendo un excedente de 30 w y desconectadno el tranformador M 
